@@ -24,9 +24,9 @@ Welcome to the cuwo wiki!
 7. You can either edit your environment variable to allow you to launch python by typing in cmd, or you can edit the +run.bat+ file in your cuwo folder to look like this: +C:\Python27\python -m cuwo.server+  
 * This assumes that Python 2.7 installed in +C:\Python27+ (which is the default installation path).
 
-8. You need to edit your server.exe (that came with Cube World) to accept connections on port 12346 instead of 12345 (which is the default).  To do this, open your server.exe in a hex editor such as http://mh-nexus.de/en/hxd/[HxD], and find the integer "12345" (+30 39+ in hex) and change it to "12346" (+3A 30+ in hex).
+8. If you want to run the MITM server, you need to edit your server.exe (that came with Cube World) to accept connections on port 12346 instead of 12345 (which is the default).  To do this, open your server.exe in a hex editor such as http://mh-nexus.de/en/hxd/[HxD], and find the integer "12345" (+30 39+ in hex) and change it to "12346" (+3A 30+ in hex).
 
-9. Run +run.bat+ and enjoy!
-* If you run +run.bat+ and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run.bat+ from the command prompt to see what errors it gives.
+9. Run +run_server.bat+ or +run_mitm.bat+ and enjoy!
+* If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run.bat+ from the command prompt to see what errors it gives.
 
 10. If you have any issues, come to #cuwo on espernet IRC.
