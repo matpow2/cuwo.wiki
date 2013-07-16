@@ -1,6 +1,6 @@
-Welcome to the **cuwo** wiki!
-
 ![cuwo](http://mp2.dk/cuwo/logo.png)
+
+Welcome to the **cuwo** wiki!
 
 Tutorials
 =========
