@@ -15,7 +15,9 @@ Welcome to the cuwo wiki!
 * For 32 bit systems, use: http://sourceforge.net/projects/pywin32/files/pywin32/Build%20218/pywin32-218.win32-py2.7.exe/download[pywin32-218.win32-py2.7.exe]
 * For 64 bit systems, use: http://sourceforge.net/projects/pywin32/files/pywin32/Build%20218/pywin32-218.win-amd64-py2.7.exe/download[pywin32-218.win-amd64-py2.7.exe]
 
-5. Install https://pypi.python.org/packages/2.7/T/Twisted/Twisted-13.1.0.win32-py2.7.msi[Twisted 13.1.0]
+5. Install http://twistedmatrix.com/trac/wiki/Downloads[Twisted] 
+* For 32 bit systems, use: http://twistedmatrix.com/Releases/Twisted/13.1/Twisted-13.1.0.win32-py2.7.msi[Twisted-13.1.0.win32-py2.7.msi]
+* For 64 bit systems, use: http://twistedmatrix.com/Releases/Twisted/13.1/Twisted-13.1.0.win-amd64-py2.7.msi[Twisted-13.1.0.win-amd64-py2.7.msi]
 
 6. Install https://pypi.python.org/pypi/zope.interface/4.0.5[zope.interface 4.0.5]
 * For 32 bit systems, use: https://pypi.python.org/packages/2.7/z/zope.interface/zope.interface-4.0.5.win32-py2.7.exe#md5=0fe8cccbbc244a23bbce79ba133f0405[zope.interface-4.0.5.win32-py2.7.exe]
