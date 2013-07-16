@@ -3,10 +3,10 @@ Welcome to the cuwo wiki!
 Tutorials
 =========
 
-* [Quick-start guide for Windows users](Quickstart)
-* [Running from source on Windows](WindowsSource)
+* [[Quick-start guide for Windows users|Quickstart]]
+* [[Running from source on Windows|WindowsSource]]
 
 Tools
 =====
 
-* [Qubicle/Cube World model converter](convertqmo)
+* [[Qubicle/Cube World model converter|convertqmo]]
