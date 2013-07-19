@@ -1,4 +1,8 @@
 ***
+Note that the prefix can be changed in server.py, Line 195
+
+By default the prefix is '/'
+***
 _{ } = Required [ ] = Optional_
 
 /pm {player} {message}
@@ -33,7 +37,7 @@ _{ } = Required [ ] = Optional_
 
 ## IRC Commands
 ***
-Note that the prefix can be changed in config.py
+Note that the prefix can be changed in config.py, Line 37
 
 By default the prefix is '.'
 ***
