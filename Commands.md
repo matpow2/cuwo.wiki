@@ -26,3 +26,8 @@ _{ } = Required [ ] = Optional_
 
 /ban {player} [reason]
 * Ban a player with or without reason
+
+## IRC Commands
+***
+.who
+* List the names of the players connected
