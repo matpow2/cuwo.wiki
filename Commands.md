@@ -35,6 +35,9 @@ _{ } = Required [ ] = Optional_
 * Blacklists a {player} and announces it in chat as '{player} has been banned: [reason]'
 * If no reason is specified as [reason], 'No reason specified' is used by default.
 
+/kill {player}
+* Kills a player and announced it in chat as '{player} was killed'
+
 ## IRC Commands
 ***
 Note that the prefix can be changed in config.py, Line 37
