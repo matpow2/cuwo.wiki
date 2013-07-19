@@ -2,30 +2,34 @@
 _{ } = Required [ ] = Optional_
 
 /pm {player} {message}
-* Send private message to a player
+* Sends a private message to {player} in the format "Player (PM): {messages}"
 
 /server
-* Server platform information
+* Displays information about the server, including the current cuwo revision and Operating System
 
 /whereis [player]
-* Show coordination of a player
+* Shows your position if left blank
+* Shows [player]'s position if specified and if player is currently online
 
 /login {password}
-* Login to access admin commands
+* Elevates your permissions to enable Admin Commands
+* {password} is configurable in /config.py, by default it is 'PASSWORDREPLACEME'
 
 ## Admin Commands
 ***
 /say {message}
-* Send global message
+* Sends {message} to all players
 
 /kick {player}
-* Kick a player
+* Forcibly disconnects {player}
 
 /setclock {time}
-* Set time of the server
+* Sets the current world time to {time}
+* {time} should be in 24hr clock format '13:37'
 
 /ban {player} [reason]
-* Ban a player with or without reason
+* Blacklists a {player} and announces it in chat as '{player} has been banned: [reason]'
+* If no reason is specified as [reason], 'No reason specified' is used by default.
 
 ## IRC Commands
 ***
