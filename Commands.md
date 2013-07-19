@@ -30,6 +30,7 @@ _{ } = Required [ ] = Optional_
 ## IRC Commands
 ***
 Note that the prefix can be changed in config.py
+
 By default the prefix is '.'
 ***
 .who
