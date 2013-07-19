@@ -15,6 +15,8 @@ _{ } = Required [ ] = Optional_
 
 ## Admin Commands
 ***
+Note that the prefix can be changed in config.py
+***
 /say {message}
 * Send global message
 
