@@ -11,6 +11,9 @@ _{ } = Required [ ] = Optional_
 /whereis [player]
 * Show coordination of a player
 
+/login {password}
+* Login to access admin commands
+
 ## Admin Commands
 ***
 /say {message}
