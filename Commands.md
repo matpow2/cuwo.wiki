@@ -38,6 +38,9 @@ _{ } = Required [ ] = Optional_
 /kill {player}
 * Kills a player and announced it in chat as '{player} was killed'
 
+/stun {player} [duration]
+* Stun {player}
+
 ## IRC Commands
 ***
 Note that the prefix can be changed in config.py, Line 37
