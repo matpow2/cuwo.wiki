@@ -12,6 +12,10 @@ Documentation
 =============
 * [[List of commands|Commands]]
 
+Develop
+=======
+* [[For developers|For developers]]
+
 Tools
 =====
 
