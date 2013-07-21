@@ -1,4 +1,4 @@
-*The following instructions explain how you run _cuwo_ on Linux.*
+**The following instructions explain how you run _cuwo_ on Linux.**
 
 1. Download the Zip-file from [here](https://github.com/matpow2/cuwo/archive/master.zip).
 2. Unzip the package and move it to your favorite place.
