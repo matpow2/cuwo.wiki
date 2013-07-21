@@ -1,4 +1,4 @@
-*The following section will guide your through getting cuwo up and running in Windows.*
+*The following section will guide you through getting cuwo up and running in Windows.*
 
 1. Either checkout the cuwo project from GitHub, or download a zip file of the project.
 
