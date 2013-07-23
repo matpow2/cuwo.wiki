@@ -17,6 +17,12 @@ _{ } = Required [ ] = Optional_
 * Elevates your permissions to enable Admin Commands
 * {password} is configurable in /config.py, by default it is 'PASSWORDREPLACEME'
 
+```/players, /who```
+* Lists the players online and their connection IDs.
+
+```/whowhere```
+* Lists the players online, their connection IDs, and their locations.
+
 ## Admin Commands
 ***
 ```/say {message}```
@@ -38,6 +44,9 @@ _{ } = Required [ ] = Optional_
 
 ```/stun {player} [duration]```
 * Stun {player}
+
+```/heal {player}```
+* Heals a payer for 1000 HP.
 
 ## IRC Commands
 ***
