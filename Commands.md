@@ -20,9 +20,6 @@ _{ } = Required [ ] = Optional_
 ```/players, /who```
 * Lists the players online and their connection IDs.
 
-```/whowhere```
-* Lists the players online, their connection IDs, and their locations.
-
 ## Admin Commands
 ***
 ```/say {message}```
