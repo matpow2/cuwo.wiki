@@ -24,9 +24,6 @@ _{ } = Required [ ] = Optional_
 * Elevates your permissions to enable Admin Commands
 * {password} is configurable in /config.py, by default it is 'PASSWORDREPLACEME'
 
-```/players, /who```
-* Lists the players online and their connection IDs.
-
 ## Admin Commands
 ***
 ```/say {message}```
