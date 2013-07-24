@@ -10,10 +10,10 @@ _{ } = Required [ ] = Optional_
 ```/server ```
 * Displays information about the server, including the current cuwo revision and OS.
 
-```.who ```
+```/who ```
 * List the names of the players connected
 
-```.whowhere ```
+```/whowhere ```
 * List the names and locations of players connected
 
 ```/whereis [player]```
