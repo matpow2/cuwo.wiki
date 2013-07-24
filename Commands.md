@@ -1,5 +1,6 @@
 ***
-By default the prefix is ```/```
+By default the in-game and console command prefix is ```/```.
+For IRC, it is ```.``` by default.
 ***
 _{ } = Required [ ] = Optional_
 
@@ -7,7 +8,13 @@ _{ } = Required [ ] = Optional_
 * Sends a private message to {player} in the format "Player (PM): message"
 
 ```/server ```
-* Displays information about the server, including the current cuwo revision and Operating System
+* Displays information about the server, including the current cuwo revision and OS.
+
+```.who ```
+* List the names of the players connected
+
+```.whowhere ```
+* List the names and locations of players connected
 
 ```/whereis [player]```
 * Shows your position if left blank
@@ -44,12 +51,3 @@ _{ } = Required [ ] = Optional_
 
 ```/heal {player}```
 * Heals a payer for 1000 HP.
-
-## IRC Commands
-***
-Note that the prefix can be changed in config.py, line 37
-
-By default the prefix is ```.```
-***
-```.who ```
-* List the names of the players connected
