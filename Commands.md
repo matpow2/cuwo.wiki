@@ -5,7 +5,7 @@ For IRC, it is ```.``` by default.
 _{ } = Required [ ] = Optional_
 
 ```/pm {player} {message}```
-* Sends a private message to {player} in the format "{player} (PM): {message}".
+* Sends a private message to {player} in the format '{you} (PM): {message}'.
 
 ```/server ```
 * Displays information about the server, including the current cuwo revision and OS.
