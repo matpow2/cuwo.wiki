@@ -9,6 +9,7 @@
 
    sudo apt-get install python-twisted
 
-4. Start your *cuwo* server with `./run_server.sh` and have fun.
+5. Edit config/base.py to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
+6. Start your *cuwo* server with `./run_server.sh` and have fun.
 
-If you have any issues post it here on GitHub.
+If you have any (reproducible) issues [post them here on GitHub](https://github.com/matpow2/cuwo/issues/new) or [come to #cuwo on EsperNet IRC](http://webchat.esper.net/?channels=cuwo&prompt=1).
