@@ -8,12 +8,12 @@ Editors like Sublime Text 2 support automatic checking/linting for PEP8 through 
 ####_Please make sure to test your changes before committing them!_
 ***
 ###Important note on commands:  
-> @command  
-> @admin
-
-is incorrect and will have different results to  
 > @admin  
 > @command
+
+is incorrect and will have different results to  
+> @command  
+> @admin
 
 Use the latter when creating elevated commands.
 ***
