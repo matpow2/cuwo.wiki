@@ -32,4 +32,4 @@
 10. Run +run_server.bat+ or +run_mitm.bat+ and enjoy!
 * If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run_server.bat+ or +run_mitm.bat+ from the command prompt to see what errors it gives.
 
-11. If you have any problems, [come talk to us on #cuwo on EsperNet IRC](http://webchat.esper.net/?channels=cuwo&prompt=1), or [open an issue](https://github.com/matpow2/cuwo/issues/new) if you can reproduce the problem.
+11. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
