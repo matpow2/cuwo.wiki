@@ -20,16 +20,19 @@
 * For 32 bit systems, use: https://pypi.python.org/packages/2.7/z/zope.interface/zope.interface-4.0.5.win32-py2.7.exe#md5=0fe8cccbbc244a23bbce79ba133f0405[zope.interface-4.0.5.win32-py2.7.exe]
 * For 64 bit systems, use: https://pypi.python.org/packages/2.7/z/zope.interface/zope.interface-4.0.5.win-amd64-py2.7.exe#md5=45770c7e5123674b8f39eba75d8386b9[zope.interface-4.0.5.win-amd64-py2.7.exe]
 
-7. You can either edit your environment variable to allow you to launch python by typing in cmd, or you can edit the +run_server.bat+ and/or +run_mitm.bat+ file in your cuwo folder to look like this: 
-* run_server.bat: +C:\Python27\python -m cuwo.server+  
-* run_mitm.bat: +C:\Python27\python -m cuwo.mitm+  
+7. Install Cython
+* Prebuilt binaries can be found here: http://www.lfd.uci.edu/~gohlke/pythonlibs/#cython
+* For 32 bit systems, use Cython-0.19.1.win32-py2.7.‌exe
+* For 64 bit systems, use Cython-0.19.1.win-amd64-py2.7.‌exe
+
+8. Install Microsoft Visual Studio 2008 (Express will work fine)
+
+9. Edit your environment variables to have +C:\Python27+ in PATH.
 * This assumes that Python 2.7 installed in +C:\Python27+ (which is the default installation path).
 
-8. If you want to run the MITM server, you need to edit your server.exe (that came with Cube World) to accept connections on port 12346 instead of 12345 (which is the default).  To do this, open your server.exe in a hex editor such as http://mh-nexus.de/en/hxd/[HxD], and find the integer "12345" (+30 39+ in hex) and change it to "12346" (+3A 30+ in hex).
+10. Edit config/base.py to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
 
-9. Edit config/base.py to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
+11. Run +build.bat+, then +run_server.bat+ and enjoy!
+* If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run_server.bat+ from the command prompt to see what errors it gives.
 
-10. Run +run_server.bat+ or +run_mitm.bat+ and enjoy!
-* If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run_server.bat+ or +run_mitm.bat+ from the command prompt to see what errors it gives.
-
-11. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
+12. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
