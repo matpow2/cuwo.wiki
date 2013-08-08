@@ -8,7 +8,7 @@
  * Archlinux: `pacman -S twisted cython`
  * Other: Search and install twisted in your package manager, otherwise compile it yourself.
 
-5. Run build.sh to build the C++ extension modules.
+5. Run `sh build.sh` to build the C++ extension modules.
 6. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
 7. Start your *cuwo* server with `./run_server.sh` and have fun.
 
