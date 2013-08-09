@@ -40,8 +40,8 @@ _{ } = Required [ ] = Optional_
 * Blacklists a {player} and announces it in chat as '{player} has been banned: [reason]'.
 * If no [reason] is specified, 'No reason specified' is used by default.
 
-```/unban {player}```
-* Unban an player.
+```/unban {IP}```
+* Unban an IP address.
 
 ```/kill {player}```
 * Kills a player and announces it in chat as '{player} was killed'.
