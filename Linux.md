@@ -3,8 +3,8 @@
 1. Checkout the repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
 2. Unzip the package and move it to your favorite place.
 3. Mark the *run_server.sh* as executable with `chmod +x run_server.sh`.
-4. Install python2.7, python-twisted and cython
- * Debian/Ubuntu: `sudo apt-get install python2.7 python-twisted cython`
+4. Install python2.7, python-twisted, python-dev and cython
+ * Debian/Ubuntu: `sudo apt-get install python2.7 python-twisted python-dev cython`
  * Archlinux: `pacman -S twisted cython`
  * Other: Search and install twisted in your package manager, otherwise compile it yourself.
 
