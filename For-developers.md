@@ -16,6 +16,8 @@ is incorrect and will have different results to
 > @admin
 
 Use the latter when creating elevated commands.
+
+Click [[here|Usergroups-and-Restrictions]] for more information on creating elevate/restricted commands.
 ***
 
 ######_(This page still needs work!)_
