@@ -5,7 +5,7 @@ Either drag .cub files to be converted onto convertqmo.bat or run the .bat with 
 Output files will be placed in **tools/out/*.qmo**
 
 ***
-```
+```text
 C:\cuwo>convertqmo -h
 usage: convertqmo.py [-h] FILE [FILE ...]
 
