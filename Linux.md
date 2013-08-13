@@ -5,7 +5,7 @@
 3. Mark the *run_server.sh* as executable with `chmod +x run_server.sh`.
 4. Install python2.7, python-twisted, python-dev and cython
  * Debian/Ubuntu: `sudo apt-get install python2.7 python-twisted python-dev cython build-essential`
- * Archlinux: `pacman -S twisted cython`
+ * Arch Linux: `pacman -S twisted cython`
  * Other: Search and install twisted/cython in your package manager, otherwise compile it yourself.
 
 5. Run `sh build.sh` to build the C++ extension modules.
