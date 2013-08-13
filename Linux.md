@@ -6,7 +6,7 @@
 4. Install python2.7, python-twisted, python-dev and cython
  * Debian/Ubuntu: `sudo apt-get install python2.7 python-twisted python-dev cython build-essential`
  * Archlinux: `pacman -S twisted cython`
- * Other: Search and install twisted in your package manager, otherwise compile it yourself.
+ * Other: Search and install twisted/cython in your package manager, otherwise compile it yourself.
 
 5. Run `sh build.sh` to build the C++ extension modules.
 6. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
