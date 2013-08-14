@@ -1,3 +1,5 @@
+Certain commands shouldn't be made available to all players. In order to grant specific players access to those commands, you will need to create a password & restricting identifier (e.g. 'admin', 'mod', 'user1') for each user/group which you can then assign to your commands.
+
 ## Creating More Usergroups
 ***
 Follow these steps to create a new group:
@@ -35,6 +37,7 @@ To restrict a command to multiple usergroups, follow these two simple steps:
 ```python
 from cuwo.script import ServerScript, command, admin
 
+
 @command
 @admin
 def say(script, *args):
@@ -45,9 +48,56 @@ def say(script, *args):
 ```python
 from cuwo.script import ServerScript, command, restrict
 
+
 @command
 @restrict('admin', 'mod')
 def say(script, *args):
     message = ' '.join(args)
     script.server.send_chat(message)
+```
+
+## @restrict Shortcuts
+***
+To avoid copying the same `@restrict` value and needing to edit multiple copies, you may assign a decorator which only requires you to update a single copy.
+
+To change `@restrict('admin', 'supermod', 'mod')` to `@staff`, follow these steps:
+
+1. Below your imports, add `staff = restrict('admin', 'supermod', 'mod')`
+2. Place `@staff` between the `@command` decorator and command definition
+
+###### (Before) Making repeating changes to a staff group
+
+```python
+@command
+@restrict('admin', 'supermod', 'mod')
+def say(script, *args):
+    message = ' '.join(args)
+    script.server.send_chat(message)
+
+
+@command
+@restrict('admin', 'supermod', 'mod')
+def kick(script, name):
+    player = script.get_player(name)
+    player.kick()
+```
+
+###### (After) Making changes to a staff group on one line
+
+```python
+staff = restrict('admin', 'supermod', 'mod')
+
+
+@command
+@staff
+def say(script, *args):
+    message = ' '.join(args)
+    script.server.send_chat(message)
+
+
+@command
+@staff
+def kick(script, name):
+    player = script.get_player(name)
+    player.kick()
 ```
