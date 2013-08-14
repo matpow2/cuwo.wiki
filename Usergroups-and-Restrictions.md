@@ -1,5 +1,7 @@
 Certain commands shouldn't be made available to all players. In order to grant specific players access to those commands, you will need to create a password & restricting identifier (e.g. 'admin', 'mod', 'user1') for each user/group which you can then assign to your commands.
 
+Players can access these commands by typing `/login {password}` where {password} is the password they've been assigned.
+
 ## Creating More Usergroups
 ***
 Follow these steps to create a new group:
