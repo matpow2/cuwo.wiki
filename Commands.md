@@ -4,6 +4,9 @@ For IRC, it is `.` by default.
 ***
 _{ } = Required [ ] = Optional_
 
+`/player {player}
+* Displays information (race, gender, class, specialization, level, power level, current HP, and max HP) for the given player.
+
 `/pm {player} {message}`
 * Sends a private message to {player} in the format '{you} (PM): {message}'.
 
