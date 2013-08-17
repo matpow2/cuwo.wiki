@@ -7,7 +7,7 @@ _Please excuse me if this reference is messy, I've never made one before._
 ## Common imports
 
 **`from`**
-* `cuwo.script`
+* `cuwo.script` - [does something]
 
    **`import`**
    * `ServerScript` - [does something]
@@ -16,7 +16,7 @@ _Please excuse me if this reference is messy, I've never made one before._
    * `get_player` - [does something]
    * `ScriptInterface` - [does something]
    * `ConnectionScript` - [does something]
-* `cuwo.common`
+* `cuwo.common` - [does something]
 
    **`import`**
    * `get_chunk` - [does something]
@@ -26,26 +26,26 @@ _Please excuse me if this reference is messy, I've never made one before._
    * `get_power` - [does something]
    * `get_item_name` - [does something]
    * `is_bit_set` - [does something]
-* `cuwo.packet`
+* `cuwo.packet` - [does something]
 
    **`import`**
    * `HitPacket` - [does something]
    * `HIT_NORMAL` - [does something]
    * `ServerUpdate` - [does something]
    * `PickupAction` - [does something]
-* `cuwo.vector`
+* `cuwo.vector` - [does something]
 
    **`import`**
    * `Vector3` - [does something]
-* `cuwo.exceptions`
+* `cuwo.exceptions` - [does something]
 
    **`import`**
    * `InvalidData` - [does something]
-* `cuwo.entity`
+* `cuwo.entity` - [does something]
 
    **`import`**
    * `FLAGS_1_HOSTILE` - [does something]
-* `cuwo.constants`
+* `cuwo.constants` - [does something]
 
    **`import`**
    * `WARRIOR_CLASS` - [does something]
