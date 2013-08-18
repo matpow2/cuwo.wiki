@@ -53,7 +53,7 @@ _{ } = Required [ ] = Optional_
 
 `/stun {player} [duration]`
 * Stun {player} for [duration] milliseconds. _(1 second is 1000 milliseconds)_
-* If no [duration] is specified, {player} will be stunned for 500ms.
+* If no [duration] is specified, {player} will be stunned for 1000ms.
 
 `/heal {player} [amount]`
 * Heals a player for [amount] HP.
