@@ -13,7 +13,7 @@ passwords = {
     'PASSWORDREPLACEME': ['admin']
 }
 ```
-_You may optionally change `PASSWORDREPLACEME` with a new password used to login as admin_
+_You should change `PASSWORDREPLACEME` with a new password used to login as admin_
 3. To create a new usergroup, add a comma to the end of the second line, and copy the formatting style on a new line:
 ```text
 passwords = {
