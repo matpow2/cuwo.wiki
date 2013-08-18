@@ -13,7 +13,6 @@ Tutorials
 Documentation
 =============
 * [[List of commands|Commands]]
-* [[API Reference|API-Reference]]
 
 Develop
 =======
