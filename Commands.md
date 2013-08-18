@@ -7,7 +7,7 @@ For additional commands, try `/help` or look in `commands.py`.
 _{ } = Required [ ] = Optional_
 
 `/player {player}`
-* Displays the given player's character information in the format `'{player}' is a lvl [level] [class] [specialization]`.
+* Displays the given player's character information in the format `'{player}' is a lvl [level] [class] ([specialization])`.
 
 `/pm {player} {message}`
 * Sends a private message to {player} in the format '{you} (PM): {message}'.
