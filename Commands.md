@@ -1,6 +1,8 @@
 ***
 By default, the in-game and console command prefix is `/`.
 For IRC, it is `.` by default.
+
+For additional commands, try `/help` or look in `commands.py`.
 ***
 _{ } = Required [ ] = Optional_
 
