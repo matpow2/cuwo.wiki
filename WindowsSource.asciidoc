@@ -32,7 +32,10 @@
 
 10. Edit +config/base.py+ to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
 
-11. Run +build.bat+, then +run_server.bat+ and enjoy!
+11. Place the data1.db, data2.db and Server.exe files in the +data+ folder.
+* Specifically, you will need the Server.exe file with the MD5 hash A6FC5AA34068B5B80C53B2439C65BE3B
+
+12. Run +build.bat+, then +run_server.bat+ and enjoy!
 * If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run_server.bat+ from the command prompt to see what errors it gives.
 
-12. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
+13. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
