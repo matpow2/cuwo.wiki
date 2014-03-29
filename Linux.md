@@ -9,7 +9,7 @@
  * Other: Search and install twisted/cython in your package manager, otherwise compile it yourself.
 
 5. Place the +data1.db+, +data2.db+ and +Server.exe+ files in the +data+ folder.
-* Specifically, you will need the Server.exe file with the MD5 hash +A6FC5AA34068B5B80C53B2439C65BE3B+
+ * Specifically, you will need the Server.exe file with the MD5 hash +A6FC5AA34068B5B80C53B2439C65BE3B+
 6. Run `sh build.sh` to build the C++ extension modules.
 7. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
 8. Start your *cuwo* server with `./run_server.sh` and have fun.
