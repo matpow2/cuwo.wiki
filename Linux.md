@@ -7,7 +7,7 @@
  * Debian/Ubuntu: `sudo apt-get install python2.7 python-twisted python-dev cython build-essential`
  * Arch Linux: `pacman -S twisted cython2`
  * Other: Search and install twisted/cython in your package manager, otherwise compile it yourself.
- * **NOTE:** You need Cython version 0.19 or higher. If your distro doesn't code with a recent
+ * **NOTE:** You need Cython version 0.19 or higher. If your distro doesn't come with a recent
    version, use `sudo apt-get install python-pip && sudo pip install cython` or equivalent to install it.
 5. Place the `data1.db`, `data2.db` and `Server.exe` files in the `data` folder.
  * Specifically, you will need the Server.exe file with the MD5 hash `A6FC5AA34068B5B80C53B2439C65BE3B`
