@@ -8,8 +8,10 @@
  * Arch Linux: `pacman -S twisted cython2`
  * Other: Search and install twisted/cython in your package manager, otherwise compile it yourself.
 
-5. Run `sh build.sh` to build the C++ extension modules.
-6. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
-7. Start your *cuwo* server with `./run_server.sh` and have fun.
+5. Place the +data1.db+, +data2.db+ and +Server.exe+ files in the +data+ folder.
+* Specifically, you will need the Server.exe file with the MD5 hash +A6FC5AA34068B5B80C53B2439C65BE3B+
+6. Run `sh build.sh` to build the C++ extension modules.
+7. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
+8. Start your *cuwo* server with `./run_server.sh` and have fun.
 
 If you have any (reproducible) issues [post them here on GitHub](https://github.com/matpow2/cuwo/issues/new) or [come to #cuwo on EsperNet IRC](http://webchat.esper.net/?channels=cuwo&prompt=1).
