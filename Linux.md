@@ -32,7 +32,7 @@ It also makes installation a lot more convenient, since it wraps the whole insta
 
 ## Running
 
-1. Place the `data1.db` and `data2.db` files in the `data` folder.
+1. Place the `data1.db` and `data4.db` files from Cube World in the `data` folder.
 2. Edit `config/base.py` to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
 3. Start your *cuwo* server with `sh run_server.sh` and have fun.
 
