@@ -11,8 +11,8 @@
 
 4. Install Cython
 * Prebuilt binaries can be found here: http://www.lfd.uci.edu/~gohlke/pythonlibs/#cython
-* For 32 bit systems, use Cython-0.20.win32-py2.7.‌exe
-* For 64 bit systems, use Cython-0.20.win-amd64-py2.7.‌exe
+* For 32 bit systems, use Cython‑0.20.1.win32‑py3.4.exe
+* For 64 bit systems, use Cython‑0.20.1.win-amd‑py3.4.exe
 
 5. Install Microsoft Visual Studio 2010 (Express will work fine)
 
