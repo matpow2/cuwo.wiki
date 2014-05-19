@@ -7,7 +7,7 @@ It also makes installation a lot more convenient, since it wraps the whole insta
 
 1. First, install whatever prerequisites there are for building Python 3.4 on your platform.
  * Ubuntu/Debian:
-   `sudo apt-get install build-essential libsqlite3-dev libssl-dev libbz2-dev`
+ `sudo apt-get install build-essential libsqlite3-dev libssl-dev libbz2-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
 3. Run `curl -L https://raw.githubusercontent.com/matpow2/cuwo/master/bootstrap.sh | bash`
 
