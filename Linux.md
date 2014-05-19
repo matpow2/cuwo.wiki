@@ -5,9 +5,9 @@
 This method is necessary if your distro does not have packages for Python 3.4 or 3.3.
 It also makes installation a lot more convenient, since it wraps the whole install in one .sh file.
 
-1. First, install whatever prerequisites there are for building Python 3.4 on your platform.
+1. First, install the prerequisites for Python 3.4, curl, and git.
  * Ubuntu/Debian:
- `sudo apt-get install build-essential libsqlite3-dev libssl-dev libbz2-dev`
+ `sudo apt-get install curl git build-essential libsqlite3-dev libssl-dev libbz2-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
 3. Run `curl -L https://raw.githubusercontent.com/matpow2/cuwo/master/bootstrap.sh | bash`
 
