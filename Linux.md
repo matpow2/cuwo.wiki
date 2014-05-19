@@ -15,10 +15,13 @@ It also makes installation a lot more convenient, since it wraps the whole insta
 1. Checkout the repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
 2. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
 3. Install either python3.3 or python3.4, and python-dev
- * Debian/Ubuntu: `sudo apt-get install **python3.3/python3.4** python-dev python-pip build-essential`
+ * Python 3.4:
+   * Debian/Ubuntu: `sudo apt-get install python3.4 python-dev python-pip build-essential`
+ * Python 3.3:
+   * Debian/Ubuntu: `sudo apt-get install python3.3 python-dev python-pip build-essential`
 4. Install Cython (and asyncio on Python 3.3)
- * Python 3.3: `sudo pip install cython asyncio`
  * Python 3.4: `sudo pip install cython`
+ * Python 3.3: `sudo pip install cython asyncio`
 5. Put the Server.exe file with MD5 `A6FC5AA34068B5B80C53B2439C65BE3B` into the `data` folder.
  * `curl -o ./data/Server.exe http://cuwo.org/Server.exe`
 6. Build cuwo
