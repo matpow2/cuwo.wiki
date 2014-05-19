@@ -7,7 +7,7 @@ It also makes installation a lot more convenient, since it wraps the whole insta
 
 1. First, install the prerequisites for Python 3.4, curl, and git.
  * Ubuntu/Debian:
- `sudo apt-get install curl git build-essential libsqlite3-dev libssl-dev libbz2-dev`
+ `sudo apt-get install -y curl git build-essential libsqlite3-dev libssl-dev libbz2-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
 3. Run `curl -L https://raw.githubusercontent.com/matpow2/cuwo/master/bootstrap.sh | bash`
 
@@ -18,10 +18,10 @@ It also makes installation a lot more convenient, since it wraps the whole insta
 3. Install either python3.3 or python3.4, and python-dev
  * Python 3.4:
    * Debian/Ubuntu:
-     `sudo apt-get install python3.4 python-dev python-pip build-essential`
+     `sudo apt-get install -y python3.4 python-dev python-pip build-essential`
  * Python 3.3:
    * Debian/Ubuntu:
-     `sudo apt-get install python3.3 python-dev python-pip build-essential`
+     `sudo apt-get install -y python3.3 python-dev python-pip build-essential`
 4. Install Cython (and asyncio on Python 3.3)
  * Python 3.4: `sudo pip install cython`
  * Python 3.3: `sudo pip install cython asyncio`
