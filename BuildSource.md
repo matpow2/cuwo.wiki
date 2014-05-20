@@ -2,7 +2,7 @@
 
 ## Method 1 (manual)
 
-This should work on at least Ubuntu 12.04 LTS and FreeBSD 8.4.
+This should work on at least Ubuntu 12.04 LTS, Mac OS X (with homebrew) and FreeBSD 8.4.
 
 1. Install python3.3 or python3.4, and python-dev
   * Debian/Ubuntu:
