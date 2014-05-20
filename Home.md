@@ -7,7 +7,7 @@ Tutorials
 
 * [[Quick-start guide for Windows users|Quickstart]]
 * [[Running from source on Windows|WindowsSource]]
-* [[Running cuwo on a Linux machine|Linux]]
+* [[Running cuwo on a Linux (or UNIX) machine|Source]]
 * [[Creating usergroups and restricting commands|Usergroups-and-Restrictions]]
 
 Documentation
