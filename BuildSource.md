@@ -17,7 +17,7 @@ This should work on at least Ubuntu 12.04 LTS and FreeBSD 8.4.
 3. Checkout the _cuwo_ repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
 4. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
 5. Build cuwo
- * `sh build.sh`
+ * `python3.4 setup.py build_ext --inplace`
 
 ## Method 2 (bootstrap.sh)
 
