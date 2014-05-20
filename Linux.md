@@ -1,6 +1,25 @@
 **The following instructions explain how you run _cuwo_ from source on Linux.**
 
-## Method 1 (bootstrap.sh)
+## Method 1 (manual)
+
+This should work on at least Ubuntu 12.04.
+
+1. Checkout the repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
+2. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
+3. Install python3.3 or python3.4, and python-dev
+ * Python 3.4:
+   * Debian/Ubuntu:
+     `sudo apt-get install -y python3.4 python3.4-dev python3-pip build-essential`
+ * Python 3.3:
+   * Debian/Ubuntu:
+     `sudo apt-get install -y python3.3 python3.3-dev python3-pip build-essential`
+4. Install Cython (and asyncio on Python 3.3)
+ * Python 3.4: `sudo pip3 install cython`
+ * Python 3.3: `sudo pip3 install cython asyncio`
+5. Build cuwo
+ * `sh build.sh`
+
+## Method 2 (bootstrap.sh)
 
 This method is necessary if your distro does not have packages for Python 3.4 or 3.3.
 It also makes installation a lot more convenient, since it wraps the whole install in one .sh file.
@@ -10,25 +29,6 @@ It also makes installation a lot more convenient, since it wraps the whole insta
  `sudo apt-get install -y curl git build-essential libsqlite3-dev libssl-dev libbz2-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
 3. Run `curl -L https://raw.githubusercontent.com/matpow2/cuwo/master/bootstrap.sh | bash`
-
-## Method 2 (manual)
-
-1. Checkout the repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
-2. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
-3. Install either python3.3 or python3.4, and python-dev
- * Python 3.4:
-   * Debian/Ubuntu:
-     `sudo apt-get install -y python3.4 python-dev python-pip build-essential`
- * Python 3.3:
-   * Debian/Ubuntu:
-     `sudo apt-get install -y python3.3 python-dev python-pip build-essential`
-4. Install Cython (and asyncio on Python 3.3)
- * Python 3.4: `sudo pip install cython`
- * Python 3.3: `sudo pip install cython asyncio`
-5. Put the Server.exe file with MD5 `A6FC5AA34068B5B80C53B2439C65BE3B` into the `data` folder.
- * `curl -o ./data/Server.exe http://cuwo.org/Server.exe`
-6. Build cuwo
- * `sh build.sh`
 
 ## Running
 
