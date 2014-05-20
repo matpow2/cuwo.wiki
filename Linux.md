@@ -2,7 +2,7 @@
 
 ## Method 1 (manual)
 
-This should work on at least Ubuntu 12.04 LTS, FreeBSD.
+This should work on at least Ubuntu 12.04 LTS and e.g. FreeBSD.
 
 1. Install python3.3 or python3.4, and python-dev
  * Python 3.4:
