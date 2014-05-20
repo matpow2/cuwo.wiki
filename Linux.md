@@ -2,7 +2,7 @@
 
 ## Method 1 (manual)
 
-This should work on at least Ubuntu 12.04.
+This should work on at least Ubuntu 12.04 LTS, FreeBSD.
 
 1. Install python3.3 or python3.4, and python-dev
  * Python 3.4:
@@ -23,6 +23,8 @@ This should work on at least Ubuntu 12.04.
 
 This method is necessary if your distro does not have packages for Python 3.4 or 3.3.
 It also makes installation a lot more convenient, since it wraps the whole install in one .sh file.
+
+This is necessary on Debian, CentOS, and older versions of Ubuntu.
 
 1. First, install the prerequisites for Python 3.4, curl, and git.
  * Ubuntu/Debian:
