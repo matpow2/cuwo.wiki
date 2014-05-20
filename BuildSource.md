@@ -1,19 +1,19 @@
-**The following instructions explain how you run _cuwo_ from source on Linux.**
+**The following instructions explain how you run _cuwo_ from source on Linux/UNIX.**
 
 ## Method 1 (manual)
 
-This should work on at least Ubuntu 12.04 LTS and e.g. FreeBSD.
+This should work on at least Ubuntu 12.04 LTS and FreeBSD 8.4.
 
 1. Install python3.3 or python3.4, and python-dev
- * Python 3.4:
-   * Debian/Ubuntu:
-     `sudo apt-get install -y python3.4 python3.4-dev python3-pip build-essential`
- * Python 3.3:
-   * Debian/Ubuntu:
-     `sudo apt-get install -y python3.3 python3.3-dev python3-pip build-essential`
+  * Debian/Ubuntu:
+    * Python 3.4:
+    `sudo apt-get install -y python3.4 python3.4-dev python3-pip build-essential`
+    * Python 3.3:
+    `sudo apt-get install -y python3.3 python3.3-dev python3-pip build-essential`
 2. Install Cython (and asyncio on Python 3.3)
- * Python 3.4: `sudo pip3 install cython`
- * Python 3.3: `sudo pip3 install cython asyncio`
+  * Debian/Ubuntu:
+    * Python 3.4: `sudo pip3 install cython`
+    * Python 3.3: `sudo pip3 install cython asyncio`
 3. Checkout the _cuwo_ repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
 4. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
 5. Build cuwo
