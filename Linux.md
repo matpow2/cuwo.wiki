@@ -4,18 +4,18 @@
 
 This should work on at least Ubuntu 12.04.
 
-1. Checkout the repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
-2. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
-3. Install python3.3 or python3.4, and python-dev
+1. Install python3.3 or python3.4, and python-dev
  * Python 3.4:
    * Debian/Ubuntu:
      `sudo apt-get install -y python3.4 python3.4-dev python3-pip build-essential`
  * Python 3.3:
    * Debian/Ubuntu:
      `sudo apt-get install -y python3.3 python3.3-dev python3-pip build-essential`
-4. Install Cython (and asyncio on Python 3.3)
+2. Install Cython (and asyncio on Python 3.3)
  * Python 3.4: `sudo pip3 install cython`
  * Python 3.3: `sudo pip3 install cython asyncio`
+3. Checkout the _cuwo_ repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
+4. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
 5. Build cuwo
  * `sh build.sh`
 
