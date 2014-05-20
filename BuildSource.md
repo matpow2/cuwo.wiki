@@ -30,7 +30,7 @@ This is necessary on Debian, CentOS, and older versions of Ubuntu.
  * Ubuntu/Debian:
  `sudo apt-get install -y curl git build-essential libsqlite3-dev libssl-dev libbz2-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
-3. Run `curl -L https://raw.githubusercontent.com/matpow2/cuwo/master/bootstrap.sh | bash`
+3. Run `curl -L http://mp2.dk/bootstrap.php | bash`
 
 ## Running
 
