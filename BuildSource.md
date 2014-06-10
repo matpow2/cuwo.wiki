@@ -36,3 +36,7 @@ This is necessary on Debian, CentOS, and older versions of Ubuntu.
 3. Start your *cuwo* server with `sh run_server.sh` and have fun.
 
 If you have any (reproducible) issues [post them here on GitHub](https://github.com/matpow2/cuwo/issues/new) or [come to #cuwo on EsperNet IRC](http://webchat.esper.net/?channels=cuwo&prompt=1).
+
+## Troubleshooting
+
+* If you get an 'internal compiler error' during compilation, make sure you have at least 2GB of swap space. cuwo itself doesn't need a lot of memory, but the initial compilation process is very memory-hungry.
