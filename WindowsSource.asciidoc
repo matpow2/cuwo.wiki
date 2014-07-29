@@ -7,7 +7,6 @@
 3. Install https://www.python.org/downloads/release/python-341/[Python 3.4]
 * For 32 bit systems, use: https://www.python.org/ftp/python/3.4.1/python-3.4.1.msi[python-3.4.1.msi]
 * For 64 bit systems, use: https://www.python.org/ftp/python/3.4.1/python-3.4.1.amd64.msi[python-3.4.1.amd64.msi]
-* *NOTE:* Make sure to enable the "Add python.exe to search path" option!
 
 4. Install Cython
 * Prebuilt binaries can be found here: http://www.lfd.uci.edu/~gohlke/pythonlibs/#cython
