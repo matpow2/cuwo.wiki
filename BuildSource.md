@@ -1,4 +1,4 @@
-**The following instructions explain how you run _cuwo_ from source on Linux/UNIX.**
+**The following instructions explain how you run _cuwo_ from source on Linux and Unix-likes.**
 
 ## Method 1 (bootstrap.sh)
 
