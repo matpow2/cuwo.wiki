@@ -8,7 +8,7 @@ This method is necessary if your distro does not have packages for Python 3.6, w
  * Ubuntu/Debian:
  `sudo apt-get install -y curl git build-essential libsqlite3-dev libssl-dev libbz2-dev libreadline-dev`
 2. Create a new directory (e.g. `~/cuwo`) and `cd` into it.
-3. Run `curl -L http://cuwo.org/bootstrap.php | bash`
+3. Run `curl -L https://git.io/vFLZX | bash`
 
 ## Method 2 (manual)
 
