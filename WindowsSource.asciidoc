@@ -4,20 +4,21 @@
 
 2. Extract the zip file's contents to your desired location.
 
-3. Install https://www.python.org/downloads/release/python-341/[Python 3.4]
-* For 32 bit systems, use: https://www.python.org/ftp/python/3.4.1/python-3.4.1.msi[python-3.4.1.msi]
-* For 64 bit systems, use: https://www.python.org/ftp/python/3.4.1/python-3.4.1.amd64.msi[python-3.4.1.amd64.msi]
+3. Install https://www.python.org/downloads/release/python-366/[Python 3.6]
+* For 32 bit systems, use: https://www.python.org/ftp/python/3.6.6/python-3.6.6.msi[python-3.6.6.msi]
+* For 64 bit systems, use: https://www.python.org/ftp/python/3.6.6/python-3.6.6.amd64.msi[python-3.6.6.amd64.msi]
 
-4. Install Cython
-* Prebuilt binaries can be found here: http://www.lfd.uci.edu/~gohlke/pythonlibs/#cython
-* For 32 bit systems, use Cython‑0.20.1.win32‑py3.4.exe
-* For 64 bit systems, use Cython‑0.20.1.win-amd‑py3.4.exe
+4. Install the (https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2017)[Visual Studio 2017 Build Tools], if you have Visual Studio 2017 C++ tooling installed you don't need to install this.
 
-5. Install Microsoft Visual Studio 2010 (Express will work fine)
+5. Install Cython and pyrr
+You need to use Cython version `0.26.1`, run `pip install Cython==0.26.1` to install it.
+You also need to install a pyrr version in the 0.9.^ range, `0.9.2` is the latest as of writing this. Run `pip install pyrr==0.9.2` to install it.
 
-7. Edit +config/base.py+ to your liking. You should perhaps edit 'server_name' and the 'PASSWORDREPLACEME' key, which is the default password for administration purposes.
+6. Build the C extensions for your system
+To build the native code needed to run the terrain generation system, etc., run `python setup.py build_ext --inplace --compiler=msvc`. This command will not work if you haven't installed either Visual Studio or the Build Tools with C++ support.
 
-8. Run +build.bat+, then +run_server.bat+ and enjoy!
-* If you run the batch file and it opens and immediately closes, click Start, run +cmd+, navigate to the folder where you extracted the cuwo files, and run +run_server.bat+ from the command prompt to see what errors it gives.
+7. Edit `config/base.py` to your liking. You should perhaps edit `server_name` and the `PASSWORDREPLACEME` key, which is the default password for administration purposes.
+
+8. Run the server from the base directory of the project with `python -m cuwo.server`
 
 9. If you have any problems, http://webchat.esper.net/?channels=cuwo&prompt=1[come talk to us on #cuwo on EsperNet IRC] or https://github.com/matpow2/cuwo/issues/new[open an issue] if you can reproduce the problem.
