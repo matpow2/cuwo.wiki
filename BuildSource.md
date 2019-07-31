@@ -18,7 +18,7 @@ This method is necessary if your distro does not have packages for Python 3.6, w
 2. Install Cython
   * Debian/Ubuntu:
     * `sudo pip3 install cython`
-3. Checkout the _cuwo_ repository from GitHub or get the souce [here](https://github.com/matpow2/cuwo/archive/master.zip).
+3. Checkout the _cuwo_ repository from GitHub or get the source [here](https://github.com/matpow2/cuwo/archive/master.zip).
 4. Unzip the package (to e.g. `~/cuwo`) and `cd` into it.
 5. Build cuwo
  * `python3.6 setup.py build_ext --inplace`
